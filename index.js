@@ -1,4 +1,4 @@
-const gameFiles = {"index.pck": [8, 61847444], "index.wasm": [5, 39514754]};
+const gameFiles = {"index.pck": [8, 61846996], "index.wasm": [5, 39514754]};
 
 async function fetchGameFile(file) {
   const asset = gameFiles[file];
